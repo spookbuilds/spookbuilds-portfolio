@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spooks Side Quests: a JavaScript, 
+    Supabase and PostgreSQL game.">
+  <title>Spooks Side Quests | SpookBuilds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="hero case-hero">
+    <h1>Spooks Side Quests</h1>
+    <p>Full-Stack Game Development Case Study</p>
+    <a href="./index.html" class="btn">Back to Portfolio</a>
+    <a href="https://www.spookssidequests.com/" class="btn" target="_blank"
+      rel="noopener noreferrer">Play the Game</a>
+  </header>
+
+  <main class="projects case-study">
+    <section class="card">
+      <h2>Project Overview</h2>
+      <img src="./images/ssq-gameplay.png" class="project-image game-image"
+        alt="Screenshot showing Spooks Side Quests gameplay">
+
+      <p>Spooks Side Quests is an ongoing fantasy idle RPG that I
+        developed and released for web browsers and Android in
+        October 2026. Players explore, gather resources, craft
+        equipment, complete quests and progress through combat.</p>
+
+      <p>I wanted to build a long-term game with interconnected
+        systems, persistent player progress and a shared account
+        across platforms. It grew from a personal coding project
+        into a released application with a database-backed backend.</p>
+
+      <p><strong>Role:</strong> Independent developer and project owner</p>
+      <p><strong>Platforms:</strong> Web browser and Android</p>
+      <p><strong>Status:</strong> Live, with ongoing development</p>
+    </section>
+
+    <section class="card">
+      <h2>Technology Stack</h2>
+
+      <div class="tech-stack">
+        <span class="tech">JavaScript</span>
+        <span class="tech">HTML &amp; CSS</span>
+        <span class="tech">Supabase</span>
+        <span class="tech">PostgreSQL</span>
+        <span class="tech">Cloudflare</span>
+        <span class="tech">Capacitor</span>
+        <span class="tech">Android</span>
+        <span class="tech">Git &amp; GitHub</span>
+      </div>
+
+      <p>The browser client uses JavaScript modules for gameplay,
+        interface behaviour and service integrations. Supabase
+        provides account services and access to PostgreSQL-backed
+        game systems. Capacitor packages the web application for
+        Android, while Cloudflare supports the web deployment.</p>
+    </section>
+
+
+    <!-- Application Architecture -->
+    <section class="card">
+      <h2>Application Architecture</h2>
+
+      <p>Spooks Side Quests uses a modular JavaScript client
+        connected to a Supabase backend and PostgreSQL database.
+        Important game actions are validated on the server
+        rather than trusting the browser alone.</p>
+
+      <div class="architecture-flow">
+
+        <div class="architecture-step">
+          <span>01 / CLIENT</span>
+          <h3>Web &amp; Android</h3>
+          <p>JavaScript handles the interface, player input
+            and presentation of gameplay systems.</p>
+        </div>
+
+        <div class="architecture-step">
+          <span>02 / BACKEND</span>
+          <h3>Supabase</h3>
+          <p>Authentication and server-side database
+            functions validate protected game actions.</p>
+        </div>
+
+        <div class="architecture-step">
+          <span>03 / DATABASE</span>
+          <h3>PostgreSQL</h3>
+          <p>Persistent character data, inventory, currencies and progression 
+            are stored in the relational database.</p>
+        </div>
+
+      </div>
+
+      <p class="case-note">
+        Cloudflare supports web deployment, while
+        Capacitor integrates the browser application into an Android app.</p>
+    </section>
+
+
+    <!-- Engineering Example -->
+    <section class="card">
+      <h2>Engineering Example: Secure Skill Rewards</h2>
+
+      <h3>The Problem</h3>
+      <p>In a browser-based game, client-side values can be
+        manipulated. Allowing the browser to control rewards,
+        inventory or currency directly could lead to
+        duplicated resources or invalid progression.</p>
+
+      <h3>My Approach</h3>
+      <p>I introduced server-authoritative operations for
+        protected gameplay systems, using Supabase and
+        PostgreSQL database functions.</p>
+
+      <ol>
+        <li>The client prepares and submits a skill action.</li>
+        <li>The backend validates the action, including
+          character ownership and gameplay requirements.</li>
+        <li>Valid actions update protected progression
+          and resources through server-controlled logic.</li>
+        <li>The client receives updated state and
+          refreshes the player interface.</li>
+      </ol>
+
+      <h3>Why It Matters</h3>
+      <p>This separates user interface behaviour from
+        trusted game-state changes. It helps maintain
+        data integrity and prevents the browser from
+        becoming the authority for valuable rewards.</p>
+
+      <p class="case-note">
+        Key learning: validating data at the correct
+        trust boundary is essential when building
+        applications with persistent user accounts.</p>
+    </section>
+
+
+
+    <section class="card">
+      <h2>Key Systems I Built</h2>
+
+      <ul>
+        <li><strong>Progression:</strong> Gathering, crafting, combat,
+          quests, equipment upgrades and dungeon systems.</li>
+        <li><strong>Persistent accounts:</strong> Cloud-linked
+          characters and shared progress across platforms.</li>
+        <li><strong>Backend validation:</strong> Server-controlled
+          changes to valuable game state and resources.</li>
+        <li><strong>Idle mechanics:</strong> Activity queues and
+          server-backed timing for offline progression.</li>
+        <li><strong>Release workflows:</strong> Testing, bug fixes,
+          deployment and Android release preparation.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Engineering Challenges</h2>
+
+      <h3>Keeping Player Data Consistent</h3>
+      <p>A game with currencies, equipment and progression needs
+        more than browser-side checks. I worked with server-owned
+        mutations and validation to protect valuable game state,
+        including inventory and skill rewards.</p>
+
+      <h3>Saving Progress Across Devices</h3>
+      <p>The web and Android versions share cloud-linked player
+        records. Revision-aware saving and conflict handling help
+        stop outdated local data from replacing server progress.</p>
+
+      <h3>Managing a Growing Codebase</h3>
+      <p>As the game expanded, separating data definitions,
+        gameplay systems and backend services became important.
+        Version control, testing and staged releases helped me
+        investigate bugs and make changes more safely.</p>
+    </section>
+
+    <section class="card">
+      <h2>Outcome and Learning</h2>
+
+      <p>I released Spooks Side Quests on the web and Android and
+        continue developing it. The project has strengthened my
+        understanding of application architecture, JavaScript,
+        relational databases, data integrity, debugging and
+        software delivery.</p>
+
+      <p>My favourite part is solving problems where code and data
+        meet: designing rules, tracing unexpected behaviour and
+        building systems that continue to work as they grow.</p>
+
+      <a href="https://www.spookssidequests.com/" class="btn" target="_blank"
+        rel="noopener noreferrer">Explore the Live Game</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 SpookBuilds</p>
+    <p>We get what everyone else gets... we get a lifetime</p>
+  </footer>
+</body>
+</html>

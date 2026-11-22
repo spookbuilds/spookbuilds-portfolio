@@ -108,3 +108,117 @@ footer {
     background-color: #00d4ff;
     color: black;
 }
+
+
+/* ============================== */
+/* SSQ CASE STUDY                 */
+/* ============================== */
+
+.case-hero {
+  padding: 80px 20px;
+  background: linear-gradient(
+    135deg,
+    #171322,
+    #372154 55%,
+    #11414a
+  );
+}
+
+.case-hero h1 {
+  font-size: clamp(34px, 5vw, 52px);
+}
+
+.case-study {
+  max-width: 1000px;
+}
+
+.case-study .card {
+  padding: clamp(20px, 4vw, 36px);
+  margin-top: 24px;
+  border-color: #39334d;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.case-study h2 {
+  margin-top: 0;
+  font-size: 26px;
+}
+
+.case-study h3 {
+  color: #d8baff;
+}
+
+.case-study p,
+.case-study li {
+  color: #e0dfec;
+  line-height: 1.7;
+}
+
+.case-study li {
+  margin-bottom: 12px;
+}
+
+.case-study .game-image {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  margin: 20px auto;
+  border: 1px solid #39334d;
+}
+
+
+/* APPLICATION ARCHITECTURE */
+
+.architecture-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.architecture-step {
+  padding: 20px;
+  background: #242134;
+  border: 1px solid #47435d;
+  border-radius: 12px;
+}
+
+.architecture-step span {
+  color: #00d4ff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.architecture-step h3 {
+  margin: 12px 0;
+  color: #ffffff;
+}
+
+.architecture-step p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.case-note {
+  padding: 12px 16px;
+  background: #201e30;
+  border-left: 4px solid #00d4ff;
+  border-radius: 4px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+  .architecture-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .case-hero {
+    padding: 60px 20px;
+  }
+
+  .case-study h2 {
+    font-size: 23px;
+  }
+}
