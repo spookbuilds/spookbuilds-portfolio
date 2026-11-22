@@ -222,3 +222,47 @@ footer {
     font-size: 23px;
   }
 }
+
+
+/* ============================== */
+/* SSQ GAMEPLAY GALLERY           */
+/* ============================== */
+
+.game-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.game-gallery figure {
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+.game-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #39334d;
+  box-sizing: border-box;
+}
+
+.game-gallery figcaption {
+  margin-top: 12px;
+  color: #d8baff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* MOBILE GALLERY */
+
+@media (max-width: 600px) {
+  .game-gallery {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin: 24px auto 0;
+  }
+}

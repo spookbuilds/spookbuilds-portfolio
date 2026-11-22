@@ -158,19 +158,51 @@
       </ul>
     </section>
 
+
+    <!-- Gameplay Gallery -->
+    <section class="card">
+      <h2>Gameplay Highlights</h2>
+
+      <p>A look at some of the interconnected systems
+        available in the Android version of the game.</p>
+
+      <div class="game-gallery">
+
+        <figure>
+          <img src="./images/ssq-quests.png" alt="Spooks Side Quests quest system"
+            loading="lazy"> <figcaption>Quests &amp; Progression</figcaption>
+        </figure>
+
+        <figure>
+          <img src="./images/ssq-craft.png" 
+            alt="Spooks Side Quests crafting interface"
+            loading="lazy"> <figcaption>Crafting &amp; Skills</figcaption>
+        </figure>
+
+        <figure>
+          <img src="./images/ssq-map.png" alt="Spooks Side Quests world map"
+            loading="lazy"> <figcaption>World Exploration</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+
     <section class="card">
       <h2>Engineering Challenges</h2>
 
-      <h3>Keeping Player Data Consistent</h3>
-      <p>A game with currencies, equipment and progression needs
-        more than browser-side checks. I worked with server-owned
-        mutations and validation to protect valuable game state,
-        including inventory and skill rewards.</p>
+      <h3>Cross-Device Saves &amp; Data Integrity</h3>
+      <p><strong>Challenge:</strong> Players can switch between
+        the browser and Android app. An older local save must
+        not overwrite newer progress or protected player data.</p>
+      <p><strong>Solution:</strong> I implemented cloud-linked
+        characters, server-owned progression and revision-aware
+        saving. The backend detects save conflicts and restricts
+        which fields routine synchronisation can update.</p>
+      <p><strong>Result:</strong> Both platforms share the same
+        character record, while the server remains responsible
+        for valuable player state.</p>
 
-      <h3>Saving Progress Across Devices</h3>
-      <p>The web and Android versions share cloud-linked player
-        records. Revision-aware saving and conflict handling help
-        stop outdated local data from replacing server progress.</p>
 
       <h3>Managing a Growing Codebase</h3>
       <p>As the game expanded, separating data definitions,
