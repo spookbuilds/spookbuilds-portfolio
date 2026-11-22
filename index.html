@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SpookBuilds</title>
+  <meta name="description" content="SpookBuilds is a developer portfolio 
+  showcasing software development, games, databases, data and automation projects.">
+  <title>SpookBuilds | Software, Data & Automation</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -11,43 +13,85 @@
 
   <header class="hero">
     <h1>SpookBuilds</h1>
-    <p>Building web apps today, creating games tomorrow!</p>
-    <a href="#projects" class="btn">Featured Builds</a>
+    <p>Software Development • Databases • Data & Automation</p>
+    <p>Building games, applications and systems that solve real problems.</p>
+    <a href="#projects" class="btn">Explore my Projects</a>
     <a href="./build-archive.html" class="btn">Build Archive</a>
     <a href="https://github.com/spookbuilds" class="btn" target="_blank"
      rel="noopener noreferrer">GitHub</a>
   </header>
 
+
   <section class="about">
     <h2>About Me</h2>
-    <p>
-      Hey, I'm RJ, the developer behind SpookBuilds.</p>
-    <p>I'm a self-taught full-stack developer passionate about building clean, 
-      user-focused web applications with HTML, CSS and JavaScript. I enjoy 
-      solving problems, learning new technologies, and creating projects that 
-      strengthen my skills through practical experience.</p>
-    <p>I'm currently expanding my knowledge through modern full-stack 
-      development, including React, Node.js and databases, while building a 
-      portfolio of real-world projects. I'm seeking a remote Junior Front-End 
-      or Full-Stack Developer role where I can continue to learn, contribute 
-      to a collaborative team, and grow as a software engineer.</p>
+
+    <p>Hey, I'm RJ, the developer behind SpookBuilds!</p>
+
+    <p>I'm a self-taught developer with a passion for coding,
+      databases, data and automation. I love solving problems,
+      creating useful systems and turning ideas into working
+      applications.</p>
+
+    <p>My biggest project is Spooks Side Quests, a fantasy idle RPG
+      that I've developed and released for both web browsers and
+      Android. Building the game has given me hands-on experience
+      with JavaScript, Supabase, PostgreSQL, Cloudflare and
+      application development.</p>
+
+    <p>Alongside my personal projects, I have professional experience
+      in website and warehouse management, where I've designed
+      processes to improve stock accuracy, track invoices and
+      identify discrepancies.</p>
+
+    <p>I'm particularly interested in software development,
+      SQL, data analysis and automation. I'm continuously
+      developing my technical skills and looking for opportunities
+      to apply them in a fully remote technical role.</p>
   </section>
+
 
   <section id="projects" class="projects">
     <h2>Featured Builds</h2>
 
+
+    <!-- Spooks Side Quests -->
     <div class="card">
-      <h3>SpookBuilds Portfolio</h3>
-      <p>My Portfolio with HTML + CSS pages hosted on GitHub. You're 
-        looking at it 😉 </p>
+      <img src="./images/ssq-gameplay.png" class="project-image game-image"
+        alt="Spooks Side Quests gameplay screenshot">
+
+      <h3>Spooks Side Quests</h3>
+
+      <p>A fantasy idle RPG developed and released for web browsers
+        and Android. Featuring interconnected skills, crafting,
+        combat, dungeons, quests and long-term progression.</p>
+
+      <p>Built using JavaScript, with Supabase and PostgreSQL
+        supporting online game systems and player data.
+        Cloudflare services support the web application,
+        while Capacitor provides the Android integration.</p>
+
+      <p>This ongoing project has given me practical experience
+        developing complex gameplay systems, working with
+        databases, debugging, testing and managing releases.</p>
+
       <div class="tech-stack">
+        <span class="tech">JavaScript</span>
         <span class="tech">HTML</span>
         <span class="tech">CSS</span>
-        <span class="tech">GitHub Pages</span>
+        <span class="tech">Supabase</span>
+        <span class="tech">PostgreSQL</span>
+        <span class="tech">Cloudflare</span>
+        <span class="tech">Capacitor</span>
+        <span class="tech">Android</span>
+        <span class="tech">Git &amp; GitHub</span>
       </div>
-        <p>Est. 22-Jun-2026</p>
-      <p>Current Version: v2.0 • Updated: 16-Jul-2026</p>
+
+      <p>Released: October 2026 | Active Development</p>
+
+      <a href="https://www.spookssidequests.com/" class="btn"
+        target="_blank" rel="noopener noreferrer">Play Spooks Side Quests</a>
     </div>
+
 
     <div class="card">
     <img src="./images/happyspots-homepage.png" class="project-image" 
@@ -78,117 +122,6 @@
     <a href="https://www.happyspotscrafts.co.uk/" 
     class="btn" target="_blank" rel="noopener noreferrer">
     Live Website</a>
-</div>
-
-    <div class="card">
-    <img src="./images/dev-book.png" class="project-image">
-    <h3>SpookBuilds Developer Handbook</h3>
-    <p>A Developer reference book containing interactive handbook 
-    cards covering JavaScript, CSS, HTML, Git and GitHub. Built as a 
-    personal learning resource while progressing through The Odin Project 
-    Foundations and preparing for intermediate learning.</p>
-     <div class="tech-stack">
-        <span class="tech">JavaScript</span>
-        <span class="tech">CSS</span>
-        <span class="tech">HTML</span>
-        <span class="tech">JavaScript Reference</span>
-        <span class="tech">DOM Manipulation</span>
-        <span class="tech">Interactive UI</span>
-        <span class="tech">Search and Filtering</span>
-        <span class="tech">Data Organisation</span>
-        <span class="tech">Responsive Design</span>
-        <span class="tech">Git & GitHub</span>
-      </div>
-    <p>Created: 16-Jul-2026</p>
-    <p>Current Version: v1.0 • Updated: 18-Jul-2026</p>
-  <a href="https://spookbuilds.github.io/spookbuilds-cheatsheet/" 
-  class="btn" target="_blank" rel="noopener noreferrer">
-  Dev Spellbook</a>
-</div>
-
-    <div class="card">
-    <img src="./images/calculator.png" class="project-image">
-    <h3>Calculator</h3>
-    <p>A fully functional calculator built with vanilla JavaScript. 
-    Features include basic arithmetic operations, keyboard support, decimal 
-    calculations, error handling, and dynamic DOM updates. Built to practise 
-    JavaScript logic, event handling, and managing application state.</p>
-     <div class="tech-stack">
-        <span class="tech">JavaScript</span>
-        <span class="tech">CSS</span>
-        <span class="tech">HTML</span>
-        <span class="tech">State Management</span>
-        <span class="tech">DOM Manipulation</span>
-        <span class="tech">Event Listeners</span>
-        <span class="tech">Functions & Logic</span>
-        <span class="tech">Error Handling</span>
-      </div>
-    <p>Created: 16-Jul-2026</p>
-    <p>Current Version: v1.0 • Updated: 16-Jul-2026</p>
-  <a href="https://spookbuilds.github.io/calculator/" 
-  class="btn" target="_blank" rel="noopener noreferrer">
-  Calculator</a>
-</div>  
-
-    <div class="card">
-      <img src="./images/etch-a-sketch.png" class="project-image">
-      <h3>Etch-A-Sketch</h3>
-      <p>Browser Etch-A-Sketch with RGB colours</p>
-     <div class="tech-stack">
-        <span class="tech">JavaScript</span>
-        <span class="tech">CSS</span>
-        <span class="tech">HTML</span>
-        <span class="tech">Flexbox</span>
-        <span class="tech">DOM Manipulation</span>
-        <span class="tech">Event Listeners</span>
-      </div>
-    <p>Created: 15-Jul-2026</p>
-    <p>Current Version: v1.0 • Updated: 15-Jul-2026</p>
-  <a href="https://spookbuilds.github.io/etch-a-sketch/" 
-  class="btn" target="_blank" rel="noopener noreferrer">
-  Etch-A-Sketch</a>
-</div>  
-
-    <div class="card">
-    <img src="./images/landing-page.png" class="project-image">
-    <h3>Odin Project Landing Page</h3>
-    <p>A landing page for my own Artwork created as one of The Odin 
-    Project's assignments. This was created by 
-    myself from scratch with what I have learnt so far.</p>
-      <div class="tech-stack">
-        <span class="tech">HTML</span>
-        <span class="tech">CSS</span>
-        <span class="tech">Flexbox</span>
-      </div>
-    <p>Created: 09-Jul-2026</p>
-      <p>Current Version: v1.0 • Updated: 09-Jul-2026</p>
-  <a href="https://spookbuilds.github.io/landing-page/" class="btn" 
-  target="_blank" 
-  rel="noopener noreferrer">Landing Page</a>
-</div>
-
-    <div class="card">
-    <img src="./images/pokemon-tracker.png" class="project-image">
-    <h3>Pokemon Search</h3>
-    <p>A Pokemon search API</p>
-       <div class="tech-stack">
-          <span class="tech">HTML</span>
-          <span class="tech">CSS</span>
-          <span class="tech">JavaScript</span>
-          <span class="tech">REST API</span>
-          <span class="tech">Local Storage</span>
-        </div>
-    <p>Created: 24-Jun-2026</p>
-      <p>Current Version: v1.0 • Updated: 24-Jun-2026</p>
-  <a href="https://spookbuilds.github.io/pokemon-pokedex/" class="btn" 
-  target="_blank" 
-  rel="noopener noreferrer">Gotta Catch 'Em All!</a>
-</div>
-
-    <div class="card">
-  <h3>Build Archive</h3>
-  <p>All My Past Builds</p>
-  <a href="./build-archive.html" class="btn">Build Archive</a>
 </div>
 
   </section>
