@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,23 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Spooks Side Quests: a JavaScript, 
     Supabase and PostgreSQL game.">
-  <title>Spooks Side Quests | SpookBuilds</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Spooks Side Quests | Spook Builds</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./public/assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./public/assets/icons/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./public/assets/icons/favicon-16.png">
+  <meta name="theme-color" content="#101014">
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-  <header class="hero case-hero">
-    <h1>Spooks Side Quests</h1>
-    <p>Full-Stack Game Development Case Study</p>
-    <a href="./index.html" class="btn">Back to Portfolio</a>
-    <a href="https://www.spookssidequests.com/" class="btn" target="_blank"
-      rel="noopener noreferrer">Play the Game</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="./index.html" aria-label="Spook Builds home">
+        <img src="./public/assets/branding/spook-builds-portfolio-horizontal-logo.webp" alt="Spook Builds" width="900" height="300">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html#projects">Projects</a>
+        <a href="./index.html#about">About</a>
+        <a href="./build-archive.html">Build archive</a>
+        <a class="nav-github" href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
+  <section class="page-hero"><div class="page-hero-inner"><p class="eyebrow">Technical case study</p><h1>Spooks Side Quests</h1><p>Full-stack game development · Web and Android</p><div class="hero-actions"><a href="./index.html#projects" class="btn">Back to portfolio</a> <a href="https://www.spookssidequests.com/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Play the game <span aria-hidden="true">↗</span></a></div></div></section>
 
-  <main class="projects case-study">
+  <main id="main-content" class="projects case-study">
     <section class="card">
       <h2>Project Overview</h2>
-      <img src="./images/ssq-gameplay.png" class="project-image game-image"
+      <img src="./images/ssq-gameplay.webp" class="project-image game-image"
         alt="Screenshot showing Spooks Side Quests gameplay">
 
       <p>Spooks Side Quests is an ongoing fantasy idle RPG that I
@@ -229,9 +240,9 @@
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 SpookBuilds</p>
-    <p>We get what everyone else gets... we get a lifetime</p>
+  <footer class="site-footer">
+    <div class="footer-inner"><span>© 2026 Spook Builds · RJ</span>
+      <a href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
   </footer>
 </body>
 </html>

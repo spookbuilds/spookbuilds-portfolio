@@ -2,135 +2,118 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SpookBuilds is a developer portfolio 
-  showcasing software development, games, databases, data and automation projects.">
-  <title>SpookBuilds | Software, Data & Automation</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RJ, developer behind Spook Builds. Software development, digital solutions and data projects, including a released full-stack game and responsive websites.">
+  <title>Spook Builds | Software Development · Digital Solutions · Data</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./public/assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./public/assets/icons/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./public/assets/icons/favicon-16.png">
+  <meta name="theme-color" content="#101014">
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
-
-  <header class="hero">
-    <h1>SpookBuilds</h1>
-    <p>Software Development • Databases • Data & Automation</p>
-    <p>Building games, applications and systems that solve real problems.</p>
-    <a href="#projects" class="btn">Explore my Projects</a>
-    <a href="./build-archive.html" class="btn">Build Archive</a>
-    <a href="https://github.com/spookbuilds" class="btn" target="_blank"
-     rel="noopener noreferrer">GitHub</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="./index.html" aria-label="Spook Builds home">
+        <img src="./public/assets/branding/spook-builds-portfolio-horizontal-logo.webp" alt="Spook Builds" width="900" height="300">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html#projects">Projects</a>
+        <a href="./index.html#about">About</a>
+        <a href="./build-archive.html">Build archive</a>
+        <a class="nav-github" href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
+  <main id="main-content">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">RJ · Independent developer</p>
+          <h1 id="hero-title">Building software that <em>solves real problems.</em></h1>
+          <p class="hero-description">I turn ideas into working applications, web experiences and data-driven systems. I enjoy the space where code, data and practical problem-solving meet.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-specialisms">Software Development <span>·</span> Digital Solutions <span>·</span> Data</p>
+        </div>
+        <div class="hero-art"><img src="./public/assets/branding/spook-builds-portfolio-mascot.webp" alt="" width="720" height="720"></div>
+      </div>
+    </section>
 
-
-  <section class="about">
-    <h2>About Me</h2>
-
-    <p>Hey, I'm RJ, the developer behind SpookBuilds!</p>
-
-    <p>I'm a self-taught developer with a passion for coding,
-      databases, data and automation. I love solving problems,
-      creating useful systems and turning ideas into working
-      applications.</p>
-
-    <p>My biggest project is Spooks Side Quests, a fantasy idle RPG
-      that I've developed and released for both web browsers and
-      Android. Building the game has given me hands-on experience
-      with JavaScript, Supabase, PostgreSQL, Cloudflare and
-      application development.</p>
-
-    <p>Alongside my personal projects, I have professional experience
-      in website and warehouse management, where I've designed
-      processes to improve stock accuracy, track invoices and
-      identify discrepancies.</p>
-
-    <p>I'm particularly interested in software development,
-      SQL, data analysis and automation. I'm continuously
-      developing my technical skills and looking for opportunities
-      to apply them in a fully remote technical role.</p>
-  </section>
-
-
-  <section id="projects" class="projects">
-    <h2>Featured Builds</h2>
-
-
-    <!-- Spooks Side Quests -->
-    <div class="card">
-      <img src="./images/ssq-gameplay.png" class="project-image game-image"
-        alt="Spooks Side Quests gameplay screenshot">
-
-      <h3>Spooks Side Quests</h3>
-
-      <p>A fantasy idle RPG developed and released for web browsers
-        and Android. Featuring interconnected skills, crafting,
-        combat, dungeons, quests and long-term progression.</p>
-
-      <p>Built using JavaScript, with Supabase and PostgreSQL
-        supporting online game systems and player data.
-        Cloudflare services support the web application,
-        while Capacitor provides the Android integration.</p>
-
-      <p>This ongoing project has given me practical experience
-        developing complex gameplay systems, working with
-        databases, debugging, testing and managing releases.</p>
-
-      <div class="tech-stack">
-        <span class="tech">JavaScript</span>
-        <span class="tech">HTML</span>
-        <span class="tech">CSS</span>
-        <span class="tech">Supabase</span>
-        <span class="tech">PostgreSQL</span>
-        <span class="tech">Cloudflare</span>
-        <span class="tech">Capacitor</span>
-        <span class="tech">Android</span>
-        <span class="tech">Git &amp; GitHub</span>
+    <section class="content-section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Portfolio</p><h2 id="projects-title">Selected projects</h2></div>
+        <a class="text-link" href="./build-archive.html">Browse build archive <span aria-hidden="true">↗</span></a>
       </div>
 
-      <p>Released: October 2026 | Active Development</p>
+      <article class="project-feature card">
+        <div class="project-media">
+          <img src="./images/ssq-gameplay.webp" alt="Spooks Side Quests gameplay interface showing the world map and player progression" width="1440" height="687" loading="lazy">
+        </div>
+        <div class="project-copy">
+          <p class="project-status"><span class="status-dot"></span> Live · Web &amp; Android</p>
+          <h3>Spooks Side Quests</h3>
+          <p class="project-kind">Full-stack application · Fantasy idle RPG</p>
+          <p>An independently developed and released game featuring interconnected skills, crafting, combat, quests and persistent player progression across devices.</p>
+          <p>I built the gameplay and interface, integrated a PostgreSQL-backed backend with Supabase, and manage testing, releases and ongoing development.</p>
+          <div class="tech-stack" aria-label="Technology stack">
+            <span class="tech">JavaScript</span><span class="tech">Supabase</span><span class="tech">PostgreSQL</span><span class="tech">Cloudflare</span><span class="tech">Capacitor</span>
+          </div>
+          <div class="project-actions">
+            <a href="./ssq-case-study.html" class="btn">Technical case study <span aria-hidden="true">→</span></a>
+            <a href="https://www.spookssidequests.com/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Live game <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
 
-      <a href="https://www.spookssidequests.com/" class="btn"
-        target="_blank" rel="noopener noreferrer">Play Spooks Side Quests</a>
-      <a href="./ssq-case-study.html" class="btn">Read Technical Case Study</a>  
-    </div>
+      <article class="project-feature card">
+        <div class="project-media"><img src="./images/happyspots-homepage.webp" alt="Happy Spots Crafts artwork website homepage" width="1200" height="675" loading="lazy"></div>
+        <div class="project-copy">
+          <p class="project-status"><span class="status-dot"></span> Live · Client website</p>
+          <h3>Happy Spots Crafts</h3>
+          <p class="project-kind">Responsive website · Artwork and illustrations</p>
+          <p>A commissioned website designed and developed from scratch for an independent artist. The site showcases portraits, artwork and illustrations, with responsive galleries, interactive sliders and a lightbox.</p>
+          <p>Built with a focus on accessible layouts, simple navigation and custom domain deployment.</p>
+          <div class="tech-stack" aria-label="Technology stack">
+            <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">JavaScript</span><span class="tech">Responsive design</span><span class="tech">GitHub Pages</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://www.happyspotscrafts.co.uk/" class="btn" target="_blank" rel="noopener noreferrer">Visit live website <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
 
-
-    <div class="card">
-    <img src="./images/happyspots-homepage.png" class="project-image" 
-    alt="Happy Spots Crafts Website">
-    <h3>Happy Spots Crafts Website</h3>
-    <p>
-    A comissioned fully responsive website created for Happy Spots Crafts, 
-    showcasing artwork, pet portraits, vehicle illustrations, murals 
-    and an upcoming colouring book release. Designed and developed 
-    from scratch with a focus on clean layouts, accessibility and 
-    a simple user experience for customers.
-    </p>
-    <div class="tech-stack">
-        <span class="tech">HTML</span>
-        <span class="tech">CSS</span>
-        <span class="tech">JavaScript</span>
-        <span class="tech">Responsive Design</span>
-        <span class="tech">Image Galleries</span>
-        <span class="tech">Lightbox</span>
-        <span class="tech">Interactive Sliders</span>
-        <span class="tech">Git & GitHub</span>
-        <span class="tech">GitHub Pages</span>
-        <span class="tech">DNS Configuration</span>
-        <span class="tech">Custom Domain Setup</span>
-    </div>
-    <p>Created: 22-Jul-2026</p>
-    <p>Current Version: v1.0 • Live Deployment</p>
-    <a href="https://www.happyspotscrafts.co.uk/" 
-    class="btn" target="_blank" rel="noopener noreferrer">
-    Live Website</a>
-</div>
-
-  </section>
-
-  <footer>
-    <p>© 2026 SpookBuilds</p>
-    <p>We get what everyone else gets... we get a lifetime</p>
+    <section class="content-section about" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><div><p class="eyebrow">About</p><h2 id="about-title">A practical approach to development</h2></div></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I'm RJ, the self-taught developer behind Spook Builds. I enjoy building useful software, understanding how systems work and making them better.</p>
+          <p>My experience spans both personal software projects and professional website and warehouse management. In my day-to-day work, I've designed processes for stock accuracy, invoice tracking and discrepancy investigations.</p>
+          <p>I'm particularly interested in software development, relational databases, SQL, data analysis and automation. I'm actively looking for fully remote technical roles where I can apply and grow those skills.</p>
+        </div>
+        <div class="skills-panel card">
+          <h3>Technical interests &amp; experience</h3>
+          <dl class="skills-list">
+            <div><dt>Development</dt><dd>JavaScript · HTML · CSS · Android</dd></div>
+            <div><dt>Data &amp; backend</dt><dd>SQL · PostgreSQL · Supabase</dd></div>
+            <div><dt>Systems &amp; delivery</dt><dd>Git · GitHub · Cloudflare · Testing</dd></div>
+            <div><dt>Problem-solving</dt><dd>Data integrity · Automation · Debugging</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="content-section archive-callout">
+      <div><h2>Explore my learning journey</h2><p>Earlier builds, experiments and hands-on projects that helped develop my technical skills.</p></div>
+      <a class="btn btn-secondary" href="./build-archive.html">View build archive <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><span>© 2026 Spook Builds · RJ</span>
+      <a href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
   </footer>
-
 </body>
 </html>

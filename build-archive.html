@@ -3,26 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Build Archive</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Build Archive | Spook Builds</title>
+    <meta name="description" content="Explore RJ's earlier learning projects, experiments and development builds.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./public/assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./public/assets/icons/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./public/assets/icons/favicon-16.png">
+  <meta name="theme-color" content="#101014">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-    <header class="hero">
-    <h1>SpookBuilds</h1>
-    <p>All my past builds showcasing my progress journey!</p>
-    <a href="./index.html" class="btn">Home</a>
-    <a href="#build-archive" class="btn">Build Archive</a>
-    <a href="https://github.com/spookbuilds" class="btn" target="_blank"
-     rel="noopener noreferrer">GitHub</a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="./index.html" aria-label="Spook Builds home">
+        <img src="./public/assets/branding/spook-builds-portfolio-horizontal-logo.webp" alt="Spook Builds" width="900" height="300">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html#projects">Projects</a>
+        <a href="./index.html#about">About</a>
+        <a href="./build-archive.html">Build archive</a>
+        <a class="nav-github" href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
+  <main id="main-content">
+    <section class="page-hero"><div class="page-hero-inner"><p class="eyebrow">Learning journey</p><h1>Build archive</h1><p>Earlier builds, experiments and practical projects that show how my development skills have grown.</p><div class="hero-actions"><a href="./index.html#projects" class="btn">Featured projects <span aria-hidden="true">→</span></a> <a href="#build-archive" class="btn btn-secondary">See all builds <span aria-hidden="true">↓</span></a></div></div></section>
     
     <section id="build-archive" class="archive">
       
     <h2>Build Archive</h2>
 
     <div class="card">
-    <img src="./images/dev-book.png" class="project-image">
+    <img src="./images/dev-book.png" class="project-image" alt="dev book project screenshot" loading="lazy">
     <h3>SpookBuilds Developer Cheatsheet</h3>
     <p>A Developer reference book containing interactive cheatsheet 
     cards covering JavaScript, CSS, HTML, Git and GitHub. Built as a 
@@ -48,7 +61,7 @@
 </div>
 
     <div class="card">
-    <img src="./images/calculator.png" class="project-image">
+    <img src="./images/calculator.png" class="project-image" alt="calculator project screenshot" loading="lazy">
     <h3>Calculator</h3>
    <p>A fully functional calculator built with vanilla JavaScript. 
     Features include basic arithmetic operations, keyboard support, decimal 
@@ -72,7 +85,7 @@
 </div>  
 
     <div class="card">
-    <img src="./images/etch-a-sketch.png" class="project-image">
+    <img src="./images/etch-a-sketch.png" class="project-image" alt="etch a sketch project screenshot" loading="lazy">
     <h3>Etch-A-Sketch</h3>
      <p>Browser Etch-A-Sketch with RGB colours</p>
      <div class="tech-stack">
@@ -92,7 +105,7 @@
 
 
     <div class="card">
-    <img src="./images/rock-paper-scissors.png" class="project-image">
+    <img src="./images/rock-paper-scissors.png" class="project-image" alt="rock paper scissors project screenshot" loading="lazy">
     <h3>Rock Paper Scissors</h3>
     <p>JavaScript Game built with The Odin Project</p>
      <div class="tech-stack">
@@ -110,7 +123,7 @@
 </div>  
 
     <div class="card">
-    <img src="./images/landing-page.png" class="project-image">
+    <img src="./images/landing-page.png" class="project-image" alt="landing page project screenshot" loading="lazy">
     <h3>Landing Page</h3>
     <p>A landing page for my own Artwork created as one of The Odin 
     Project's assignments. This was created by myself from scratch with 
@@ -127,7 +140,7 @@
 </div>    
 
     <div class="card">
-    <img src="./images/recipes.png" class="project-image">
+    <img src="./images/recipes.png" class="project-image" alt="recipes project screenshot" loading="lazy">
     <h3>Simple Recipe Page</h3>
     <p>A simple first HTML + CSS page on The Odin Project - working my way 
     through their learning!</p>
@@ -142,7 +155,7 @@
 </div>
 
     <div class="card">
-    <img src="./images/pokemon-tracker.png" class="project-image">
+    <img src="./images/pokemon-tracker.png" class="project-image" alt="pokemon tracker project screenshot" loading="lazy">
     <h3>Pokemon Search</h3>
     <p>A Pokemon search API</p>
       <div class="tech-stack">
@@ -159,7 +172,7 @@
 </div>
 
     <div class="card">
-    <img src="./images/todo-list.png" class="project-image">
+    <img src="./images/todo-list.png" class="project-image" alt="todo list project screenshot" loading="lazy">
     <h3>To-Do List</h3>
     <p>An easy to-do list with dates and priority levels.</p>
       <div class="tech-stack">
@@ -175,7 +188,7 @@
 </div>
 
     <div class="card">
-    <img src="./images/click-game.png" class="project-image">
+    <img src="./images/click-game.png" class="project-image" alt="click game project screenshot" loading="lazy">
     <h3>Click Power Game</h3>
     <p>My first JavaScript game with upgrades and progression.</p>
      <div class="tech-stack">
@@ -191,9 +204,10 @@
 
   </section>
 
-  <footer>
-    <p>© 2026 SpookBuilds</p>
-    <p>We get what everyone else gets... we get a lifetime</p>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><span>© 2026 Spook Builds · RJ</span>
+      <a href="https://github.com/spookbuilds" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
   </footer>
 
 </body>
